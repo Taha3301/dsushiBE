@@ -1,0 +1,9 @@
+{
+  "FrontendUrl": "https://taha3301.github.io/<repo>",
+  "Jwt": {
+    "Key": "your_jwt_key_here",
+    "Issuer": "your_issuer",
+    "Audience": "your_audience",
+    "ExpireMinutes": "60"
+  }
+}
